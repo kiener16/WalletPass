@@ -37,12 +37,49 @@ footer{background:#0c1522;color:#aab4c0;padding:25px 0;font-size:12px}.foot{disp
 .wallet-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
 .wallet-links a{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:800;color:inherit}
 .wallet-links img{height:34px;max-width:130px;object-fit:contain;border-radius:6px}
-.demo-video{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:13px;background:#101b2b;margin-top:4px}
+
 .onboard-wide{grid-column:1/-1}
-.onboard-wide .video-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
 .onboard-note{font-size:12px!important;font-weight:700;color:#1687ff!important}
-@media(max-width:700px){.onboard-grid{grid-template-columns:1fr}.onboard-wide{grid-column:auto}.onboard-wide .video-pair{grid-template-columns:1fr}}
-\n</style>
+@media(max-width:700px){.onboard-grid{grid-template-columns:1fr}.onboard-wide{grid-column:auto}}
+\n
+/* WalletPass premium refresh: bento, glass, soft depth and restrained parallax */
+:root{--wp-accent:#eab96a;--wp-accent2:#bd8746}
+body{overflow-x:hidden}
+.hero{isolation:isolate;background-size:120% 120%;background-position:center;transition:background-position .15s linear}
+.hero:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 15% 12%,#ffffff12,transparent 42%),linear-gradient(180deg,transparent 68%,#06101f22)}
+.hero-grid{z-index:1}
+.visual{transform:translate3d(0,var(--parallax-y,0px),0);will-change:transform}
+.wash-card,.loyalty-card{backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 28px 75px #0007, inset 0 1px 0 #ffffff38}
+.bubble{background:#ffffffd9;border:1px solid #ffffffb5;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 18px 45px #0002, inset 0 1px 0 #fff}
+.grid3{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(155px,auto);gap:16px}
+.grid3 .feature{grid-column:span 2;position:relative;overflow:hidden;min-height:210px;border-radius:25px;background:linear-gradient(145deg,#ffffffed,#f4f8fc);box-shadow:12px 12px 28px #0b29400d,-8px -8px 24px #ffffffb8;border:1px solid #ffffffd9;transition:transform .28s ease,box-shadow .28s ease}
+.grid3 .feature:first-child{grid-column:span 3;grid-row:span 1}
+.grid3 .feature:nth-child(2){grid-column:span 3}
+.grid3 .feature:nth-child(3){grid-column:span 6;min-height:150px}
+.grid3 .feature:after,.onboard-card:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-65px;bottom:-80px;background:radial-gradient(circle,#eab96a22,transparent 70%);pointer-events:none}
+.grid3 .feature:hover,.onboard-card:hover{transform:translateY(-5px);box-shadow:0 22px 48px #0b294018,-5px -5px 18px #ffffffa8}
+.feature .icon{box-shadow:5px 5px 12px #102b4b12,-4px -4px 10px #fff}
+.onboarding{background:linear-gradient(180deg,#f7faff,#edf3f8)}
+.onboard-grid{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(190px,auto);gap:16px}
+.onboard-card{grid-column:span 3;position:relative;overflow:hidden;border-radius:24px;background:linear-gradient(145deg,#ffffffd9,#ffffff80);border:1px solid #ffffffd9;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:12px 12px 28px #102b4b0c,-8px -8px 22px #ffffffb8;transition:transform .28s ease,box-shadow .28s ease}
+.onboard-card:nth-child(3){grid-column:span 4}
+.onboard-card:nth-child(4){grid-column:span 2}
+.onboard-card.onboard-wide{grid-column:span 6;min-height:150px}
+.onboard-card .stepno{display:inline-flex;align-items:center;gap:8px}
+.onboard-card .stepno:before{content:"";width:7px;height:7px;border-radius:50%;background:#eab96a;box-shadow:0 0 12px #eab96a}
+.wallet-links span{padding:9px 12px;border-radius:999px;background:#ffffffb8;border:1px solid #ffffff;box-shadow:4px 4px 10px #102b4b0b,-3px -3px 8px #fff;color:inherit;font-size:11px;font-weight:750}
+.step{border-radius:20px;box-shadow:8px 8px 20px #102b4b0b,-6px -6px 18px #ffffffa8;transition:transform .25s ease}
+.reward{border-radius:20px;box-shadow:8px 8px 22px #102b4b0b,-6px -6px 18px #ffffffa8;transition:transform .25s ease}
+.reward:hover,.step:hover{transform:translateY(-3px)}
+.pricebox{backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 30px 70px #0003,inset 0 1px 0 #ffffff30}
+.btn{transition:transform .22s ease,filter .22s ease,box-shadow .22s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07);box-shadow:0 16px 36px #1687ff40}
+@media(max-width:800px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}.grid3 .feature,.grid3 .feature:first-child,.grid3 .feature:nth-child(2),.grid3 .feature:nth-child(3){grid-column:span 1;min-height:200px}.grid3 .feature:nth-child(3){grid-column:span 2}.onboard-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}.onboard-card,.onboard-card:nth-child(3),.onboard-card:nth-child(4){grid-column:span 1}.onboard-card.onboard-wide{grid-column:span 2}}
+@media(max-width:560px){.grid3{grid-template-columns:1fr}.grid3 .feature,.grid3 .feature:first-child,.grid3 .feature:nth-child(2),.grid3 .feature:nth-child(3){grid-column:span 1;min-height:0}.onboard-grid{grid-template-columns:1fr}.onboard-card,.onboard-card:nth-child(3),.onboard-card:nth-child(4),.onboard-card.onboard-wide{grid-column:span 1}.onboard-card{padding:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.visual{transform:none!important}}
+
+</style>
 </head>
 <body>
 <header><div class="wrap nav"><div class="brand">WALLET<span>PASS</span></div><a class="cta" href="#inversion">Ver propuesta ↗</a></div></header>
@@ -82,21 +119,18 @@ footer{background:#0c1522;color:#aab4c0;padding:25px 0;font-size:12px}.foot{disp
     <div class="stepno">PASO 01</div><h3>Registra tu negocio</h3>
     <p>Crea tu cuenta y añade los datos de tu negocio y la recompensa que ofrecerás para configurar un programa personalizado.</p>
     <div class="wallet-links"><span>✓ Compatible con Apple Wallet</span><span>✓ Compatible con Google Wallet</span></div>
-    <video class="demo-video" controls preload="none" playsinline src="https://sadmfgr4zmj4awmi.public.blob.vercel-storage.com/onboarding/v5/welcome.es.mp4"></video>
+    
    </article>
    <article class="onboard-card">
     <div class="stepno">PASO 02</div><h3>Añade tu logo y los datos del negocio</h3>
     <p>Diseña tu tarjeta con tu logo, colores e imágenes y configura los sellos. Ajusta la experiencia para que refleje la identidad de tu negocio.</p>
     <p class="onboard-note">Configúralo una vez y actívalo con un clic.</p>
-    <video class="demo-video" controls preload="none" playsinline src="https://sadmfgr4zmj4awmi.public.blob.vercel-storage.com/onboarding/v5/card.es.mp4"></video>
+    
    </article>
    <article class="onboard-card">
     <div class="stepno">PASO 03</div><h3>Crea carteles con IA y ponlos en tu mostrador</h3>
     <p>Diseña un cartel con código QR usando la IA integrada, imprímelo y colócalo en tu mostrador o caja para que tus clientes lo escaneen. También puedes crear campañas y gráficos.</p>
-    <div class="video-pair">
-     <video class="demo-video" controls preload="none" playsinline src="https://sadmfgr4zmj4awmi.public.blob.vercel-storage.com/onboarding/v5/poster.es.mp4"></video>
-     <video class="demo-video" controls preload="none" playsinline src="https://sadmfgr4zmj4awmi.public.blob.vercel-storage.com/onboarding/v5/scanner.es.mp4"></video>
-    </div>
+    
    </article>
    <article class="onboard-card">
     <div class="stepno">PASO 04</div><h3>¡Todo listo! Tus clientes ya pueden participar</h3>
@@ -122,4 +156,7 @@ footer{background:#0c1522;color:#aab4c0;padding:25px 0;font-size:12px}.foot{disp
 <section class="final"><div class="wrap"><div class="kicker">El siguiente paso</div><h2>Tu comida conquista. WalletPass ayuda a que regresen.</h2><p>Definamos las recompensas ideales para tu menú, personalicemos tu tarjeta y pon en marcha tu programa de fidelización.</p><a class="btn" href="#inversion">Comenzar con WalletPass ↗</a></div></section>
 </main>
 <footer><div class="wrap foot"><b>WALLETPASS</b><span>Tu restaurante. Tus clientes. Tus recompensas.</span><span>Propuesta comercial · Restaurantes</span></div></footer>
+<script>
+(()=>{const hero=document.querySelector('.hero'),visual=document.querySelector('.visual');if(!hero||!visual||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;let ticking=false;const update=()=>{const r=hero.getBoundingClientRect();const progress=Math.max(0,Math.min(1,-r.top/Math.max(1,r.height)));visual.style.setProperty('--parallax-y',(progress*24)+'px');ticking=false};window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(update);ticking=true}},{passive:true});update()})();
+</script>
 </body></html>
