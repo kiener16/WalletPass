@@ -14,3 +14,6 @@ Puede publicarse directamente con GitHub Pages:
 
 ## Personalización
 Edita `index.html` para cambiar nombre del comercio, recompensas, precios o textos.
+
+## Verificación de despliegue
+Este cambio es un commit de prueba para comprobar que Cloudflare Pages detecta actualizaciones en la rama `walletpass-carwash`.
